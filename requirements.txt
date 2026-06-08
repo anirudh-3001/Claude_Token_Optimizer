@@ -1,0 +1,5 @@
+Flask
+Flask-Cors
+tiktoken
+pdfminer.six
+markitdown
